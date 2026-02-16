@@ -11,3 +11,11 @@ class Character(models.Model):
     
     def is_dead(self):
         return self.current_hp == 0
+    
+class Player(Character):
+    def __str__(self):
+        return super().__str__()
+
+class Monster(Character):
+    def __str__(self):
+        return super().__str__()
