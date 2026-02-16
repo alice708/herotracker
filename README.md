@@ -13,3 +13,11 @@ For keeping track of hero and monster health and stats in a TTRPG.
 SECRET_KEY=my-secret-key
 DEBUG=True
 ```
+
+## Roadmap
+- Display list of characters
+- Make current HP editable in that view
+- Split characters into players and monsters
+- When character dies display differently e.g. greyed out
+- GM view - can create monsters and add them to the main view
+- Spell slot and ability tracker tracker, with "long rest" button to reset

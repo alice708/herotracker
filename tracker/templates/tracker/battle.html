@@ -1,0 +1,9 @@
+{% if characters %}
+    <ul>
+    {% for character in characters %}
+        <li><a href="/polls/{{ character.name}}/">{{ character.name }}: {{ character.current_hp }}/{{ character.max_hp }}</a></li>
+    {% endfor %}
+    </ul>
+{% else %}
+    <p>No characters.</p>
+{% endif %}
